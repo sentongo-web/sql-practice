@@ -78,3 +78,7 @@ INSERT INTO orders (order_id, customer_id, order_date, sales) VALUES
     (1003, 3, '2021-06-18', 20),
     (1004, 6, '2021-08-31', 10);
 GO
+
+
+
+SELECT * FROM orders;
